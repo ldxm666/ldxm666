@@ -1,65 +1,134 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 186" width="840" height="186" role="img" aria-label="晓屿. (@ldxm666)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 190" width="840" height="190" role="img" aria-label="晓屿. (@ldxm666)">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#111317"/>
-      <stop offset="100%" stop-color="#0B0C0F"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
     </linearGradient>
+
+    <!-- Soft peripheral metallic light wash in right negative space -->
+    <radialGradient id="ambientRight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.075"/>
+      <stop offset="55%" stop-color="#E2E8F0" stop-opacity="0.055"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle top & bottom machined-edge rim sheen -->
     <linearGradient id="topSheen" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.52"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
+    <linearGradient id="botSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#7DD3FC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Subtle liquid-platinum sheen across headline -->
+    <linearGradient id="nameSheen" x1="-100%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E4E8F0"/>
+      <stop offset="44%" stop-color="#F5F7FA"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="56%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#E4E8F0"/>
+      <animate attributeName="x1" values="-120%;120%" dur="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;240%" dur="8.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Fade mask for minimalist right-hand harmonic ribbon -->
+    <linearGradient id="ribbonFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94A3B8" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#94A3B8" stop-opacity="0.32"/>
+      <stop offset="76%" stop-color="#7DD3FC" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <filter id="microGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
     <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="839" height="185" rx="14"/>
+      <rect x="0.5" y="0.5" width="839" height="189" rx="14"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect width="840" height="186" fill="url(#bg)"/>
+    <rect width="840" height="190" fill="url(#bg)"/>
 
-    <!-- Single quiet architectural 1px top-edge highlight -->
-    <rect x="-240" y="0" width="240" height="1.5" fill="url(#topSheen)">
-      <animate attributeName="x" values="-240;900" dur="10s" repeatCount="indefinite"/>
+    <!-- Whisper-soft breathing ambient glow anchored in right negative space -->
+    <ellipse cx="730" cy="86" rx="220" ry="118" fill="url(#ambientRight)">
+      <animate attributeName="cx" values="710;756;710" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="78;98;78" dur="16s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Quiet machined 1px rim highlights (top & counter-gliding bottom) -->
+    <rect x="-220" y="0" width="220" height="1.5" fill="url(#topSheen)">
+      <animate attributeName="x" values="-220;900" dur="9.5s" repeatCount="indefinite"/>
     </rect>
+    <rect x="900" y="188.5" width="180" height="1.5" fill="url(#botSheen)">
+      <animate attributeName="x" values="900;-220" dur="13s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Delicate minimalist harmonic ribbon in open right negative space -->
+    <g opacity="0.9">
+      <path d="M 616 116 C 660 94, 700 130, 742 104 C 766 89, 784 98, 802 94" fill="none" stroke="url(#ribbonFade)" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+      <path id="heroCurve" d="M 616 106 C 656 76, 694 124, 734 94 C 760 75, 782 88, 802 82" fill="none" stroke="url(#ribbonFade)" stroke-width="1.25" stroke-linecap="round"/>
+      <!-- Traveling specular dash gliding quietly along the curve -->
+      <path d="M 616 106 C 656 76, 694 124, 734 94 C 760 75, 782 88, 802 82" fill="none" stroke="#7DD3FC" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="28 220" opacity="0.78" filter="url(#microGlow)">
+        <animate attributeName="stroke-dashoffset" values="248;0" dur="6.2s" repeatCount="indefinite"/>
+      </path>
+      <!-- Tiny anchor terminal dot -->
+      <circle cx="802" cy="82" r="2.2" fill="#7DD3FC" opacity="0.72">
+        <animate attributeName="opacity" values="0.35;0.9;0.35" dur="3.6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
 
     <!-- Eyebrow -->
     <text x="36" y="42"
       font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-      font-size="11" font-weight="500" letter-spacing="1.6" fill="#868D9B">SYSTEMS · ANDROID KERNEL · AI TOOLING</text>
+      font-size="11" font-weight="500" letter-spacing="1.6" fill="#868E9C">SYSTEMS · ANDROID KERNEL · AI TOOLING</text>
 
-    <!-- Active status pill (top-right) -->
+    <!-- Active status pill (top-right) with delicate breathing halo -->
     <g transform="translate(716, 24)">
-      <rect width="88" height="26" rx="13" fill="#15181F" stroke="#262A34" stroke-width="1"/>
+      <rect width="88" height="26" rx="13" fill="#141820" stroke="#272C37" stroke-width="1"/>
       <circle cx="15" cy="13" r="3.2" fill="#10B981">
-        <animate attributeName="opacity" values="1;0.38;1" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.45;1" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="15" cy="13" r="3.2" fill="none" stroke="#10B981" stroke-width="1">
+        <animate attributeName="r" values="3.2;7.8" dur="3.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.55;0" dur="3.2s" repeatCount="indefinite"/>
       </circle>
       <text x="27" y="17"
         font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="10.5" font-weight="600" letter-spacing="1" fill="#B2B8C4">ACTIVE</text>
+        font-size="10.5" font-weight="600" letter-spacing="1" fill="#B3BAC6">ACTIVE</text>
     </g>
 
     <!-- Primary Editorial Name + Handle -->
-    <text x="36" y="92"
+    <text x="36" y="94"
       font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
-      font-size="34" font-weight="700" letter-spacing="-0.6" fill="#F5F6F8">晓屿.</text>
-    <text x="128" y="90"
+      font-size="34" font-weight="700" letter-spacing="-0.6" fill="url(#nameSheen)">晓屿.</text>
+    <text x="128" y="92"
       font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-      font-size="15.5" font-weight="500" fill="#868D9B">@ldxm666</text>
+      font-size="15.5" font-weight="500" fill="#868E9C">@ldxm666</text>
 
     <!-- Clear single-line role description -->
-    <text x="36" y="124"
+    <text x="36" y="126"
       font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif"
-      font-size="14.5" font-weight="400" fill="#B2B8C4">底层系统与内核研究 · Android 逆向与 LSPosed 生态 · AI Agent 基础设施</text>
+      font-size="14.5" font-weight="400" fill="#B3BAC6">底层系统与内核研究 · Android 逆向与 LSPosed 生态 · AI Agent 基础设施</text>
 
     <!-- Quiet metadata baseline -->
-    <line x1="36" y1="145" x2="804" y2="145" stroke="#1E2128" stroke-width="1"/>
-    <text x="36" y="167"
+    <line x1="36" y1="148" x2="804" y2="148" stroke="#1E222B" stroke-width="1"/>
+    <text x="36" y="170"
       font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-      font-size="11" fill="#868D9B">C / C++   ·   eBPF   ·   KernelSU   ·   LSPosed   ·   IDA / Frida   ·   MCP</text>
-    <text x="804" y="167" text-anchor="end"
+      font-size="11" fill="#868E9C">C / C++   ·   eBPF   ·   KernelSU   ·   LSPosed   ·   IDA / Frida   ·   MCP</text>
+    <text x="804" y="170" text-anchor="end"
       font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-      font-size="11" fill="#868D9B">SINCE 2022</text>
+      font-size="11" fill="#868E9C">SINCE 2022</text>
   </g>
 
-  <rect x="0.5" y="0.5" width="839" height="185" rx="14" fill="none" stroke="#23262E" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="189" rx="14" fill="none" stroke="#242832" stroke-width="1"/>
 </svg>

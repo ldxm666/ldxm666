@@ -1,131 +1,171 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" width="840" height="184" role="img" aria-label="GitHub Activity &amp; Languages for @ldxm666">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 188" width="840" height="188" role="img" aria-label="GitHub Activity &amp; Languages for @ldxm666">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#111317"/>
-      <stop offset="100%" stop-color="#0B0C0F"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#0A0B0E"/>
     </linearGradient>
-    <linearGradient id="barSheen" x1="0" y1="0" x2="1" y2="0">
+
+    <radialGradient id="ambientCorner" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.075"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="topSheen" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.52"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
+
+    <linearGradient id="barSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="sparkArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7DD3FC" stop-opacity="0"/>
+    </linearGradient>
+
     <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="839" height="183" rx="14"/>
+      <rect x="0.5" y="0.5" width="839" height="187" rx="14"/>
     </clipPath>
     <clipPath id="langClip">
-      <rect x="456" y="58" width="348" height="7" rx="3.5"/>
+      <rect x="456" y="60" width="348" height="7" rx="3.5"/>
     </clipPath>
   </defs>
 
   <g clip-path="url(#cardClip)">
-    <rect width="840" height="184" fill="url(#bg)"/>
+    <rect width="840" height="188" fill="url(#bg)"/>
 
-    <!-- Left column: Overview -->
+    <!-- Whisper-soft ambient sheen in lower-right corner -->
+    <ellipse cx="770" cy="170" rx="200" ry="90" fill="url(#ambientCorner)">
+      <animate attributeName="cx" values="740;790;740" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Matching machined 1px top-edge highlight -->
+    <rect x="-220" y="0" width="220" height="1.5" fill="url(#topSheen)">
+      <animate attributeName="x" values="-220;900" dur="11.5s" begin="2.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Left column: Overview + real 16-week sparkline -->
     <text x="36" y="38"
       font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-      font-size="11" font-weight="500" letter-spacing="1.6" fill="#868D9B">GITHUB OVERVIEW</text>
-    
-    <text x="36" y="84"
-      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-      font-size="26" font-weight="600" letter-spacing="-0.5" fill="#F5F6F8">744</text>
-    <text x="36" y="102"
-      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-      font-size="10.5" font-weight="500" letter-spacing="1" fill="#868D9B">TOTAL STARS</text>
-    <text x="232" y="84"
-      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-      font-size="26" font-weight="600" letter-spacing="-0.5" fill="#F5F6F8">156</text>
-    <text x="232" y="102"
-      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-      font-size="10.5" font-weight="500" letter-spacing="1" fill="#868D9B">YEARLY COMMITS</text>
-    <text x="36" y="148"
-      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-      font-size="26" font-weight="600" letter-spacing="-0.5" fill="#F5F6F8">15</text>
-    <text x="36" y="166"
-      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-      font-size="10.5" font-weight="500" letter-spacing="1" fill="#868D9B">PUBLIC REPOS</text>
-    <text x="232" y="148"
-      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-      font-size="26" font-weight="600" letter-spacing="-0.5" fill="#F5F6F8">41</text>
-    <text x="232" y="166"
-      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-      font-size="10.5" font-weight="500" letter-spacing="1" fill="#868D9B">FOLLOWERS</text>
+      font-size="11" font-weight="500" letter-spacing="1.6" fill="#868E9C">GITHUB OVERVIEW</text>
 
-    <!-- Clean vertical hairline divider -->
-    <line x1="420" y1="24" x2="420" y2="160" stroke="#1E2128" stroke-width="1"/>
+    <g opacity="0.92">
+      <path d="M 272 42 C 275.8 42, 275.8 42, 279.6 42 C 283.4 42, 283.4 40.2, 287.2 40.2 C 291 40.2, 291 24, 294.8 24 C 298.6 24, 298.6 41.6, 302.4 41.6 C 306.2 41.6, 306.2 41.6, 310 41.6 C 313.8 41.6, 313.8 38.9, 317.6 38.9 C 321.4 38.9, 321.4 40.7, 325.2 40.7 C 329 40.7, 329 37.2, 332.8 37.2 C 336.6 37.2, 336.6 36.7, 340.4 36.7 C 344.2 36.7, 344.2 27.5, 348 27.5 C 351.8 27.5, 351.8 37.2, 355.6 37.2 C 359.4 37.2, 359.4 33.7, 363.2 33.7 C 367 33.7, 367 42, 370.8 42 C 374.6 42, 374.6 41.6, 378.4 41.6 C 382.2 41.6, 382.2 36.7, 386 36.7 L 386 44.0 L 272 44.0 Z" fill="url(#sparkArea)"/>
+      <path d="M 272 42 C 275.8 42, 275.8 42, 279.6 42 C 283.4 42, 283.4 40.2, 287.2 40.2 C 291 40.2, 291 24, 294.8 24 C 298.6 24, 298.6 41.6, 302.4 41.6 C 306.2 41.6, 306.2 41.6, 310 41.6 C 313.8 41.6, 313.8 38.9, 317.6 38.9 C 321.4 38.9, 321.4 40.7, 325.2 40.7 C 329 40.7, 329 37.2, 332.8 37.2 C 336.6 37.2, 336.6 36.7, 340.4 36.7 C 344.2 36.7, 344.2 27.5, 348 27.5 C 351.8 27.5, 351.8 37.2, 355.6 37.2 C 359.4 37.2, 359.4 33.7, 363.2 33.7 C 367 33.7, 367 42, 370.8 42 C 374.6 42, 374.6 41.6, 378.4 41.6 C 382.2 41.6, 382.2 36.7, 386 36.7" fill="none" stroke="#7DD3FC" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+      <circle cx="386" cy="36.7" r="2.3" fill="#7DD3FC">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    
+    <text x="36" y="86"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+      font-size="26" font-weight="600" letter-spacing="-0.5" fill="#F5F7FA">744</text>
+    <text x="36" y="104"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+      font-size="10.5" font-weight="500" letter-spacing="1" fill="#868E9C">TOTAL STARS</text>
+    <text x="232" y="86"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+      font-size="26" font-weight="600" letter-spacing="-0.5" fill="#F5F7FA">157</text>
+    <text x="232" y="104"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+      font-size="10.5" font-weight="500" letter-spacing="1" fill="#868E9C">YEARLY COMMITS</text>
+    <text x="36" y="150"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+      font-size="26" font-weight="600" letter-spacing="-0.5" fill="#F5F7FA">15</text>
+    <text x="36" y="168"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+      font-size="10.5" font-weight="500" letter-spacing="1" fill="#868E9C">PUBLIC REPOS</text>
+    <text x="232" y="150"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+      font-size="26" font-weight="600" letter-spacing="-0.5" fill="#F5F7FA">41</text>
+    <text x="232" y="168"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+      font-size="10.5" font-weight="500" letter-spacing="1" fill="#868E9C">FOLLOWERS</text>
+
+    <!-- Clean vertical hairline divider with slow quiet specular pulse -->
+    <line x1="420" y1="24" x2="420" y2="164" stroke="#1E222B" stroke-width="1"/>
+    <line x1="420" y1="24" x2="420" y2="164" stroke="#7DD3FC" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="24 140" opacity="0.52">
+      <animate attributeName="stroke-dashoffset" values="164;0" dur="7.2s" repeatCount="indefinite"/>
+    </line>
 
     <!-- Right column: Languages -->
     <text x="456" y="38"
       font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-      font-size="11" font-weight="500" letter-spacing="1.6" fill="#868D9B">TOP LANGUAGES</text>
+      font-size="11" font-weight="500" letter-spacing="1.6" fill="#868E9C">TOP LANGUAGES</text>
 
-    <rect x="456" y="58" width="348" height="7" rx="3.5" fill="#1A1D24"/>
+    <rect x="456" y="60" width="348" height="7" rx="3.5" fill="#1A1E26"/>
     <g clip-path="url(#langClip)">
-      <rect x="456.0" y="58" width="185.3" height="7" fill="#F4F4F5"/>
-      <rect x="641.3" y="58" width="47.5" height="7" fill="#7DD3FC"/>
-      <rect x="688.9" y="58" width="39.7" height="7" fill="#A1A1AA"/>
-      <rect x="728.6" y="58" width="37.7" height="7" fill="#64748B"/>
-      <rect x="766.2" y="58" width="33.4" height="7" fill="#52525B"/>
-      <rect x="799.7" y="58" width="4.3" height="7" fill="#3F3F46"/>
-      <rect x="366" y="58" width="90" height="7" fill="url(#barSheen)">
+      <rect x="456.0" y="60" width="185.3" height="7" fill="#F4F4F5"/>
+      <rect x="641.3" y="60" width="47.5" height="7" fill="#7DD3FC"/>
+      <rect x="688.9" y="60" width="39.7" height="7" fill="#A1A1AA"/>
+      <rect x="728.6" y="60" width="37.7" height="7" fill="#64748B"/>
+      <rect x="766.2" y="60" width="33.4" height="7" fill="#52525B"/>
+      <rect x="799.7" y="60" width="4.3" height="7" fill="#3F3F46"/>
+      <rect x="366" y="60" width="90" height="7" fill="url(#barSheen)">
         <animate attributeName="x" values="366;844" dur="7.5s" repeatCount="indefinite"/>
       </rect>
     </g>
     
-    <g transform="translate(456, 96)">
+    <g transform="translate(456, 98)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#F4F4F5"/>
       <text x="16" y="0"
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-        font-size="13" font-weight="500" fill="#F5F6F8">Kotlin</text>
+        font-size="13" font-weight="500" fill="#F5F7FA">Kotlin</text>
       <text x="164" y="0" text-anchor="end"
         font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="12" fill="#868D9B">53.3%</text>
+        font-size="12" fill="#868E9C">53.3%</text>
     </g>
-    <g transform="translate(640, 96)">
+    <g transform="translate(640, 98)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#7DD3FC"/>
       <text x="16" y="0"
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-        font-size="13" font-weight="500" fill="#F5F6F8">Python</text>
+        font-size="13" font-weight="500" fill="#F5F7FA">Python</text>
       <text x="164" y="0" text-anchor="end"
         font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="12" fill="#868D9B">13.7%</text>
+        font-size="12" fill="#868E9C">13.7%</text>
     </g>
-    <g transform="translate(456, 127)">
+    <g transform="translate(456, 129)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#A1A1AA"/>
       <text x="16" y="0"
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-        font-size="13" font-weight="500" fill="#F5F6F8">Java</text>
+        font-size="13" font-weight="500" fill="#F5F7FA">Java</text>
       <text x="164" y="0" text-anchor="end"
         font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="12" fill="#868D9B">11.4%</text>
+        font-size="12" fill="#868E9C">11.4%</text>
     </g>
-    <g transform="translate(640, 127)">
+    <g transform="translate(640, 129)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#64748B"/>
       <text x="16" y="0"
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-        font-size="13" font-weight="500" fill="#F5F6F8">JavaScript</text>
+        font-size="13" font-weight="500" fill="#F5F7FA">JavaScript</text>
       <text x="164" y="0" text-anchor="end"
         font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="12" fill="#868D9B">10.8%</text>
+        font-size="12" fill="#868E9C">10.8%</text>
     </g>
-    <g transform="translate(456, 158)">
+    <g transform="translate(456, 160)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#52525B"/>
       <text x="16" y="0"
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-        font-size="13" font-weight="500" fill="#F5F6F8">C++</text>
+        font-size="13" font-weight="500" fill="#F5F7FA">C++</text>
       <text x="164" y="0" text-anchor="end"
         font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="12" fill="#868D9B">9.6%</text>
+        font-size="12" fill="#868E9C">9.6%</text>
     </g>
-    <g transform="translate(640, 158)">
+    <g transform="translate(640, 160)">
       <circle cx="4" cy="-4.5" r="3.5" fill="#3F3F46"/>
       <text x="16" y="0"
         font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-        font-size="13" font-weight="500" fill="#F5F6F8">PowerShell</text>
+        font-size="13" font-weight="500" fill="#F5F7FA">PowerShell</text>
       <text x="164" y="0" text-anchor="end"
         font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
-        font-size="12" fill="#868D9B">1.2%</text>
+        font-size="12" fill="#868E9C">1.2%</text>
     </g>
   </g>
 
-  <rect x="0.5" y="0.5" width="839" height="183" rx="14" fill="none" stroke="#23262E" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="839" height="187" rx="14" fill="none" stroke="#242832" stroke-width="1"/>
 </svg>
