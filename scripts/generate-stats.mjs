@@ -34,7 +34,7 @@ async function fetchStats(token) {
         name
         login
         followers { totalCount }
-        repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
+        repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC) {
           totalCount
           nodes {
             name
