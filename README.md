@@ -1,20 +1,45 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img src="./assets/header-dark.svg" alt="晓屿. (@ldxm666)" width="100%" />
+</picture>
+
+<br/>
+
+### Focus
+
+| Area | Stack |
+| :--- | :--- |
+| **Systems & Kernel** | `C / C++20` · `Win32 Native` · `Linux eBPF` · `KernelSU` · `Android GKI2` |
+| **Android & LSPosed** | `libxposed API 102` · `Kotlin` · `Java` · `Smali` · `DexKit` · `JADX` |
+| **Reverse Engineering** | `IDA Pro` · `Ghidra` · `REA` · `Frida` · `x64dbg` · `ELF / PE / Native SO` |
+| **AI Agent & MCP** | `Dynamic MCP Routing` · `Context Compression` · `Node.js` · `Python` |
+
+<br/>
+
+### Selected Work
+
+| Project | Description | Stack | Stars |
+| :--- | :--- | :--- | ---: |
+| **[MapAdKiller](https://github.com/ldxm666/MapAdKiller)** | 高德 / 百度 / 腾讯地图去广告与 UI 深度定制（libxposed API 102） | `Kotlin` | ★ 683 |
+| **[mcp-tool-gate](https://github.com/ldxm666/mcp-tool-gate)** | 跨 Agent 动态 MCP 工具路由网关 · 按需加载，节省 97%+ Token | `Node.js` | — |
+| **[android-root-mcp](https://github.com/ldxm666/android-root-mcp)** | Root 安卓语义控件树、原生输入守护与 LSPosed 调试 MCP | `Python` | ★ 8 |
+| **[TeleVip-Desktop](https://github.com/ldxm666/TeleVip-Desktop)** | Telegram Windows 原生高性能桌面端增强工具 | `C++` | ★ 9 |
+| **[CellularPro-Unlocker](https://github.com/ldxm666/CellularPro-Unlocker)** | CellularPro 会员解锁模块 · 兼容 KernelSU / Magisk 与 LSPosed | `Java` | ★ 25 |
+| **[Scene-Port-Hider](https://github.com/ldxm666/Scene-Port-Hider-by-eBPF)** | 内核态 eBPF 隐藏 Scene 运行时端口 | `eBPF` | — |
+
+<br/>
+
+### Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
+  <img src="./assets/metrics-dark.svg" alt="GitHub Activity & Languages" width="100%" />
+</picture>
+
+<br/>
+
 <div align="center">
-
-<!-- Minimalist Obsidian × Precision Kinetic Profile Canvas -->
-<img src="./assets/profile.svg" alt="晓屿. (@ldxm666) — Minimalist Kinetic Profile" width="100%" />
-
-<br/>
-
-<!-- Matching Monochrome Quick-Jump Dock -->
-[![MapAdKiller](https://img.shields.io/github/stars/ldxm666/MapAdKiller?style=flat-square&logo=android&logoColor=a1a1aa&label=MapAdKiller&color=18181b&labelColor=09090b)](https://github.com/ldxm666/MapAdKiller)
-[![MCP ToolGate](https://img.shields.io/badge/MCP_ToolGate-v1.0.0-18181b?style=flat-square&logo=node.js&logoColor=a1a1aa&labelColor=09090b)](https://github.com/ldxm666/mcp-tool-gate)
-[![android-root-mcp](https://img.shields.io/github/stars/ldxm666/android-root-mcp?style=flat-square&logo=python&logoColor=a1a1aa&label=android-root-mcp&color=18181b&labelColor=09090b)](https://github.com/ldxm666/android-root-mcp)
-[![TeleVip-Desktop](https://img.shields.io/github/stars/ldxm666/TeleVip-Desktop?style=flat-square&logo=cplusplus&logoColor=a1a1aa&label=TeleVip-Desktop&color=18181b&labelColor=09090b)](https://github.com/ldxm666/TeleVip-Desktop)
-[![CellularPro-Unlocker](https://img.shields.io/github/stars/ldxm666/CellularPro-Unlocker?style=flat-square&logo=linux&logoColor=a1a1aa&label=CellularPro&color=18181b&labelColor=09090b)](https://github.com/ldxm666/CellularPro-Unlocker)
-[![Scene eBPF](https://img.shields.io/badge/Scene_eBPF-Port_Hider-18181b?style=flat-square&logo=c&logoColor=a1a1aa&labelColor=09090b)](https://github.com/ldxm666/Scene-Port-Hider-by-eBPF)
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=ldxm666&hide_border=false&border=27272a&border_radius=14&background=09090b&ring=e4e4e7&fire=fafafa&currStreakLabel=a1a1aa&sideLabels=a1a1aa&currStreakNum=fafafa&sideNums=e4e4e7&dates=71717a&stroke=27272a" alt="GitHub Streak" />
-
+<sub>晓屿. · <a href="https://github.com/ldxm666">@ldxm666</a> · Craft with precision.</sub>
 </div>

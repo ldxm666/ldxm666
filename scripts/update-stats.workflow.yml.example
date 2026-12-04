@@ -16,14 +16,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Generate stats & top-langs SVGs
+      - name: Generate minimalist profile SVGs and README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ldxm666
-        run: node scripts/generate-stats.mjs
-      - name: Commit updated SVGs if changed
+        run: node scripts/generate-profile.mjs
+      - name: Commit updated profile assets if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.svg assets/top-langs.svg
-          git diff --cached --quiet || (git commit -m "chore: refresh GitHub stats SVGs" && git push)
+          git add assets/ README.md
+          git diff --cached --quiet || (git commit -m "chore: refresh GitHub profile metrics" && git push)
