@@ -86,8 +86,8 @@
 ### `> telemetry --github` · 开源活跃度
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ldxm666&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=22d3ee&icon_color=34d399&text_color=cbd5e1&ring_color=a78bfa" alt="ldxm666 GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ldxm666&layout=compact&theme=tokyonight&hide_border=true&bg_color=080d18&title_color=22d3ee&text_color=cbd5e1&langs_count=6" alt="Top Languages" />
+  <img height="175" src="./assets/stats.svg" alt="ldxm666 GitHub Stats" />
+  <img height="175" src="./assets/top-langs.svg" alt="Top Languages" />
 </div>
 
 <div align="center">
